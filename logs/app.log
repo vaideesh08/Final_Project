@@ -1,0 +1,43 @@
+12-05-2026 11:58:48 INFO  [Hooks] - ExtentReports initialized → C:\Users\2479970\OneDrive - Cognizant\Desktop\Final_Evaluation_Project\reports\ExtentReport.html
+12-05-2026 11:58:48 INFO  [Hooks] - ========================================
+12-05-2026 11:58:48 INFO  [Hooks] - Scenario STARTED: Search cruises in London
+12-05-2026 11:58:48 INFO  [Hooks] - ========================================
+12-05-2026 11:58:48 INFO  [ConfigReader] - config.properties loaded successfully
+12-05-2026 11:58:48 INFO  [DriverManager] - Initializing browser: chrome
+12-05-2026 11:58:51 INFO  [DriverManager] - ChromeDriver started successfully
+12-05-2026 11:58:52 INFO  [DriverManager] - Browser maximized, implicit wait set to 20s
+12-05-2026 11:58:52 INFO  [DriverManager] - Navigated to: https://www.booking.com
+12-05-2026 11:58:53 INFO  [CruiseSteps] - Step: I am on Booking.com homepage for cruise search
+12-05-2026 11:58:53 INFO  [CruisePage] - CruisePage initialized
+12-05-2026 11:58:53 INFO  [CruiseSteps] - Step: I search cruises in 'London'
+12-05-2026 11:58:55 INFO  [CruisePage] - Sign-in popup dismissed
+12-05-2026 11:58:59 INFO  [CruisePage] - Clicked on Attractions tab
+12-05-2026 11:58:59 INFO  [CruisePage] - Entering destination: London
+12-05-2026 11:58:59 INFO  [CruisePage] - Destination selected: London
+12-05-2026 11:58:59 INFO  [CruiseSteps] - Step: For the next 5 days
+12-05-2026 11:58:59 INFO  [CruiseSteps] - Check-in: 2026-05-13 | Check-out: 2026-05-18
+12-05-2026 11:59:00 INFO  [CruisePage] - Check-in date selected: 2026-05-13
+12-05-2026 11:59:00 INFO  [CruisePage] - Check-out date selected: 2026-05-18
+12-05-2026 11:59:00 INFO  [CruiseSteps] - Step: Apply filter of 'Boat tours & cruises'
+12-05-2026 11:59:00 INFO  [CruisePage] - Clicked Search button
+12-05-2026 11:59:00 INFO  [CruisePage] - Expanding cruise filter
+12-05-2026 11:59:03 INFO  [CruisePage] - Boat tours & cruises filter applied
+12-05-2026 11:59:03 INFO  [CruiseSteps] - Step: Cruise results should be displayed
+12-05-2026 11:59:03 INFO  [CruisePage] - Printing top 3 cruise results
+12-05-2026 11:59:03 INFO  [CruisePage] - Cruise 1: River Thames Cruise
+12-05-2026 11:59:03 INFO  [CruisePage] - Price: Rs. 1,995
+12-05-2026 11:59:07 INFO  [CruisePage] - Duration: Duration: 40 minutes
+12-05-2026 11:59:07 INFO  [CruisePage] - Languages Offered: English French Spanish Japanese German Italian Russian
+12-05-2026 11:59:07 INFO  [CruisePage] - Cruise 2: Westminster to Greenwich Sightseeing Cruise
+12-05-2026 11:59:07 INFO  [CruisePage] - Price: Rs. 2,214
+12-05-2026 11:59:08 INFO  [CruisePage] - Duration: Duration: 1 hour
+12-05-2026 11:59:10 INFO  [CruisePage] - Languages Offered: German English Italian French Spanish
+12-05-2026 11:59:10 INFO  [CruisePage] - Cruise 3: London Eye and River Cruise Ticket
+12-05-2026 11:59:10 INFO  [CruisePage] - Price: Rs. 5,921
+12-05-2026 11:59:31 WARN  [CruisePage] - Duration not available for: London Eye and River Cruise Ticket
+12-05-2026 11:59:51 WARN  [CruisePage] - No languages found for: London Eye and River Cruise Ticket
+12-05-2026 11:59:51 INFO  [CruiseSteps] - Writing cruise results to Excel: testdata/HotelDetails.xlsx | Sheet: TestCase2
+12-05-2026 11:59:51 INFO  [CruisePage] - Extracting data for top 3 cruises
+12-05-2026 11:59:53 INFO  [CruisePage] - Cruise Extracted — Name: River Thames Cruise | Price: Rs. 1,995 | Duration: Duration: 40 minutes | Languages: English French Spanish Japanese German Italian Russian
+12-05-2026 11:59:55 INFO  [CruisePage] - Cruise Extracted — Name: Westminster to Greenwich Sightseeing Cruise | Price: Rs. 2,214 | Duration: Duration: 1 hour | Languages: German English Italian French Spanish
+12-05-2026 11:59:58 WARN  [CruisePage] - Duration not available for: London Eye and River Cruise Ticket
